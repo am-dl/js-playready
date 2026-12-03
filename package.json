@@ -1,0 +1,19 @@
+{
+  "name": "js-playready",
+  "version": "0.1.0",
+  "description": "A PlayReady license challenge module for the web.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./cdm": "./src/cdm.mjs",
+    "./device": "./src/device.mjs"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

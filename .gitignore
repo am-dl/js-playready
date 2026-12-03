@@ -1,0 +1,6 @@
+node_modules/
+*.prd
+*.pem
+device_*
+.DS_Store
+test/
